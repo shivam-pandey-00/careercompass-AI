@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CareerCompass</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <h1>Career<span>Compass AI</span></h1>
+      </div>
+
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Assessment</a>
+        <a href="#">Roadmap</a>
+        <a href="#">Reports</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Discover Your Ideal Career Path with AI</h2>
+
+        <p>
+          CareerCompass AI helps you find suitable career options based on your
+          interests, strengths, goals and real-world constraints.
+        </p>
+
+        <button id="startBtn">Start Assessment</button>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature-card">
+        <h3>Career Discovery</h3>
+        <p>Get personalized career recommendations based on your profile.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>AI Roadmaps</h3>
+        <p>Generate step-by-step learning roadmaps for your chosen career.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Bottleneck Analysis</h3>
+        <p>Identify challenges and receive practical solutions.</p>
+      </div>
+    </section>
+    <!-- Assessment Section -->
+    <section class="assessment" id="assessment">
+      <h2>Career Assessment</h2>
+
+      <div class="assessment-form">
+        <input type="text" id="name" placeholder="Enter Your Name" />
+
+        <textarea
+          id="interests"
+          placeholder="Your Interests (Technology, Business, Design...)"
+        ></textarea>
+
+        <textarea
+          id="strengths"
+          placeholder="Your Strengths (Problem Solving, Creativity...)"
+        ></textarea>
+
+        <textarea
+          id="constraints"
+          placeholder="Your Constraints (Village, Low Budget, No Relocation...)"
+        ></textarea>
+
+        <textarea id="goal" placeholder="Your Career Goal"></textarea>
+
+        <button id="generateBtn">Generate Career Plan</button>
+      </div>
+    </section>
+    <!-- Results Section -->
+    <section class="results hidden" id="results">
+      <h2>Recommended Career Paths</h2>
+
+      <div class="career-cards" id="careerCards">
+        <!-- <div class="career-card">
+          <h3>Web Development</h3>
+          <p>Suitability Score: 90%</p>
+        </div>
+
+        <div class="career-card">
+          <h3>Digital Marketing</h3>
+          <p>Suitability Score: 80%</p>
+        </div>
+
+        <div class="career-card">
+          <h3>UI/UX Design</h3>
+          <p>Suitability Score: 75%</p>
+        </div> -->
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
